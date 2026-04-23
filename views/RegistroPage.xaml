@@ -1,0 +1,206 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Semana3.views.RegistroPage"
+             Title="Fase A – Grado"
+             BackgroundColor="{AppThemeBinding Light={StaticResource FormBackgroundLight}, Dark={StaticResource FormBackgroundDark}}">
+
+    <Grid RowDefinitions="Auto,*" ColumnDefinitions="*">
+        <!-- Header Section -->
+        <VerticalStackLayout Grid.Row="0" Grid.Column="0" Padding="{StaticResource FormPadding}" Spacing="{StaticResource FormSpacing}">
+            <!-- Logo -->
+            <Image Source="logo_tec.svg" 
+                   Aspect="AspectFit"
+                   HeightRequest="{OnIdiom 60, Desktop=90}"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,12" />
+
+            <!-- Title -->
+            <Label Text="FASE A - GRADO" Style="{StaticResource HeaderTitleStyle}" />
+
+            <!-- Subtitle -->
+            <Label Text="Formulario de registro" Style="{StaticResource HeaderSubtitleStyle}" />
+
+            <!-- Description -->
+            <Label Text="Complete la siguiente información para realizar su inscripción." 
+                   Style="{StaticResource HeaderDescriptionStyle}" />
+        </VerticalStackLayout>
+
+        <!-- Main Content -->
+        <ScrollView Grid.Row="1" Grid.Column="0">
+            <Grid ColumnDefinitions="{OnIdiom '*', Desktop='2*,1*'}" 
+                  Padding="{StaticResource FormPadding}" 
+                  ColumnSpacing="{OnIdiom 0, Desktop=24}">
+
+                <!-- Left Column: Form -->
+                <Frame Grid.Column="0" Style="{StaticResource CardStyle}">
+                    <VerticalStackLayout Spacing="{StaticResource FormSpacing}">
+
+                        <!-- Datos Personales Section -->
+                        <HorizontalStackLayout Spacing="12" Margin="0,0,0,8">
+                            <Label Text="👤" FontSize="24" VerticalOptions="Center" />
+                            <Label Text="Datos personales" 
+                                   Style="{StaticResource SectionLabelStyle}" 
+                                   VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+
+                        <!-- Identificación -->
+                        <Label Text="Identificación" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Picker x:Name="pickerTipoId" Title="CÉDULA" Style="{StaticResource InputPickerStyle}">
+                                <Picker.Items>
+                                    <x:String>CÉDULA</x:String>
+                                    <x:String>PASAPORTE</x:String>
+                                </Picker.Items>
+                            </Picker>
+                        </Frame>
+
+                        <!-- Número -->
+                        <Label Text="Número" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Entry x:Name="entryNumeroId" Placeholder="Ej. 0123456789" Keyboard="Numeric" Style="{StaticResource InputEntryStyle}" />
+                        </Frame>
+
+                        <!-- Apellidos -->
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                            <VerticalStackLayout Grid.Column="0">
+                                <Label Text="Apellido paterno" Style="{StaticResource InputLabelStyle}" />
+                                <Frame Style="{StaticResource InputFrameStyle}">
+                                    <Entry x:Name="entryApellidoPaterno" Placeholder="" Style="{StaticResource InputEntryStyle}" />
+                                </Frame>
+                            </VerticalStackLayout>
+                            <VerticalStackLayout Grid.Column="1">
+                                <Label Text="Apellido materno" Style="{StaticResource InputLabelStyle}" />
+                                <Frame Style="{StaticResource InputFrameStyle}">
+                                    <Entry x:Name="entryApellidoMaterno" Placeholder="" Style="{StaticResource InputEntryStyle}" />
+                                </Frame>
+                            </VerticalStackLayout>
+                        </Grid>
+
+                        <!-- Nombres -->
+                        <Label Text="Nombres completos" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Entry x:Name="entryNombres" Placeholder="" Style="{StaticResource InputEntryStyle}" />
+                        </Frame>
+
+                        <!-- Teléfono -->
+                        <Label Text="Teléfono personal" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Entry x:Name="entryTelefono" Placeholder="(02) 234 5678" Keyboard="Telephone" Style="{StaticResource InputEntryStyle}" />
+                        </Frame>
+
+                        <!-- Correo -->
+                        <Label Text="Correo personal" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Entry x:Name="entryCorreo" Placeholder="nombre.apellido@correo.com" Keyboard="Email" Style="{StaticResource InputEntryStyle}" />
+                        </Frame>
+
+                        <!-- Confirmar Correo -->
+                        <Label Text="Confirmar correo" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Entry x:Name="entryConfirmarCorreo" Placeholder="nombre.apellido@correo.com" Keyboard="Email" Style="{StaticResource InputEntryStyle}" />
+                        </Frame>
+
+                        <!-- Datos Académicos Section -->
+                        <HorizontalStackLayout Spacing="12" Margin="0,16,0,8">
+                            <Label Text="🎓" FontSize="24" VerticalOptions="Center" />
+                            <Label Text="Datos académicos" 
+                                   Style="{StaticResource SectionLabelStyle}" 
+                                   VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+
+                        <!-- Carrera -->
+                        <Label Text="Carrera" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Picker x:Name="pickerCarrera" Title="Seleccione..." Style="{StaticResource InputPickerStyle}">
+                                <Picker.Items>
+                                    <x:String>Ingeniería en Software</x:String>
+                                    <x:String>Ingeniería Industrial</x:String>
+                                    <x:String>Administración de Empresas</x:String>
+                                </Picker.Items>
+                            </Picker>
+                        </Frame>
+
+                        <!-- Modalidad -->
+                        <Label Text="Modalidad" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Picker x:Name="pickerModalidad" Title="Seleccione..." Style="{StaticResource InputPickerStyle}">
+                                <Picker.Items>
+                                    <x:String>Presencial</x:String>
+                                    <x:String>En Línea</x:String>
+                                    <x:String>Híbrida</x:String>
+                                </Picker.Items>
+                            </Picker>
+                        </Frame>
+
+                        <!-- Campus -->
+                        <Label Text="Campus" Style="{StaticResource InputLabelStyle}" />
+                        <Frame Style="{StaticResource InputFrameStyle}">
+                            <Picker x:Name="pickerCampus" Title="Seleccione..." Style="{StaticResource InputPickerStyle}">
+                                <Picker.Items>
+                                    <x:String>Cuenca</x:String>
+                                    <x:String>Guayaquil</x:String>
+                                    <x:String>Quito</x:String>
+                                </Picker.Items>
+                            </Picker>
+                        </Frame>
+
+                        <!-- Submit Button -->
+                        <Button Text="✈️ Enviar inscripción"
+                                Clicked="OnEnviarClicked"
+                                Style="{StaticResource SubmitButtonStyle}"
+                                Margin="0,16,0,0" />
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Right Column: Info Sidebar (Desktop only) -->
+                <VerticalStackLayout Grid.Column="1" Spacing="{StaticResource FormSpacing}" IsVisible="{OnIdiom False, Desktop=True}">
+
+                    <!-- Información Card -->
+                    <Frame Style="{StaticResource CardStyle}">
+                        <VerticalStackLayout Spacing="16">
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="ℹ️" FontSize="24" VerticalOptions="Center" />
+                                <Label Text="Información" Style="{StaticResource SectionLabelStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="📱" FontSize="20" VerticalOptions="Center" />
+                                <Label Text="099 123 4567" Style="{StaticResource InfoCardItemStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="☎️" FontSize="20" VerticalOptions="Center" />
+                                <Label Text="02 299 0000 - Ext: 101/102" Style="{StaticResource InfoCardItemStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="✉️" FontSize="20" VerticalOptions="Center" />
+                                <Label Text="info@tiuniversidad.edu.ec" Style="{StaticResource InfoCardItemStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Enlaces Card -->
+                    <Frame Style="{StaticResource CardStyle}">
+                        <VerticalStackLayout Spacing="12">
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="🔗" FontSize="24" VerticalOptions="Center" />
+                                <Label Text="Enlaces" Style="{StaticResource SectionLabelStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="»" FontSize="16" TextColor="{StaticResource PrimaryColor}" VerticalOptions="Center" />
+                                <Label Text="Preguntas Frecuentes" Style="{StaticResource InfoCardItemStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+
+                            <HorizontalStackLayout Spacing="12">
+                                <Label Text="»" FontSize="16" TextColor="{StaticResource PrimaryColor}" VerticalOptions="Center" />
+                                <Label Text="Calendario Académico" Style="{StaticResource InfoCardItemStyle}" VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+                </VerticalStackLayout>
+            </Grid>
+        </ScrollView>
+    </Grid>
+</ContentPage>

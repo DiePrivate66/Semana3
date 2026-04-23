@@ -1,0 +1,38 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# NuGet
+.nuget/
+
+# User-specific files
+*.user
+*.userchoices
+*.suo
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MAUI
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Backup files
+*.bak
+*~
+
+# Log files
+*.log

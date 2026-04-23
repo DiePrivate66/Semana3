@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="400" height="120">
+  <!-- TEC Letters -->
+  <g fill="#008B99">
+    <!-- T -->
+    <rect x="20" y="40" width="120" height="30" rx="15"/>
+    <rect x="70" y="70" width="30" height="140" rx="15"/>
+
+    <!-- E -->
+    <rect x="200" y="40" width="110" height="30" rx="15"/>
+    <rect x="210" y="40" width="30" height="170" rx="15"/>
+    <rect x="200" y="120" width="110" height="25" rx="12"/>
+    <rect x="200" y="190" width="110" height="30" rx="15"/>
+
+    <!-- C -->
+    <circle cx="385" cy="125" r="85" fill="none" stroke="#008B99" stroke-width="30"/>
+    <line x1="315" y1="50" x2="315" y2="200" stroke="#008B99" stroke-width="30" stroke-linecap="round"/>
+  </g>
+
+  <!-- Circle with Gray Dot -->
+  <g>
+    <circle cx="550" cy="80" r="45" fill="#008B99"/>
+    <circle cx="570" cy="60" r="25" fill="#808080"/>
+  </g>
+
+  <!-- Parallel Lines -->
+  <g stroke="#008B99" stroke-width="35" stroke-linecap="round" fill="none">
+    <line x1="600" y1="50" x2="800" y2="50"/>
+    <line x1="650" y1="120" x2="850" y2="120"/>
+    <line x1="600" y1="190" x2="800" y2="190"/>
+  </g>
+
+  <!-- Gray Shape -->
+  <polygon points="850,80 920,50 950,150 880,180" fill="#808080"/>
+
+  <!-- Bottom Text -->
+  <text x="500" y="260" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#008B99" letter-spacing="3">
+    TECNOLÓGICO SUDAMERICANO
+  </text>
+</svg>

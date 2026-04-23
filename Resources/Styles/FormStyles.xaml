@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <!-- Form Responsive Spacing -->
+    <OnIdiom x:Key="FormPadding"
+             x:TypeArguments="Thickness"
+             Default="20">
+        <OnIdiom.Tablet>32</OnIdiom.Tablet>
+        <OnIdiom.Desktop>48</OnIdiom.Desktop>
+    </OnIdiom>
+
+    <OnIdiom x:Key="FormSpacing"
+             x:TypeArguments="x:Double"
+             Default="12">
+        <OnIdiom.Tablet>18</OnIdiom.Tablet>
+        <OnIdiom.Desktop>24</OnIdiom.Desktop>
+    </OnIdiom>
+
+    <!-- Input Frame Style -->
+    <Style x:Key="InputFrameStyle" TargetType="Frame">
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="BorderColor" Value="{AppThemeBinding Light={StaticResource Gray300}, Dark={StaticResource Gray100}}" />
+        <Setter Property="BackgroundColor" Value="Transparent" />
+        <Setter Property="HasShadow" Value="False" />
+        <Setter Property="Padding" Value="12" />
+    </Style>
+
+    <!-- Input Entry Style -->
+    <Style x:Key="InputEntryStyle" TargetType="Entry">
+        <Setter Property="BackgroundColor" Value="Transparent" />
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource White}}" />
+        <Setter Property="PlaceholderColor" Value="{AppThemeBinding Light={StaticResource Gray400}, Dark={StaticResource Gray300}}" />
+        <Setter Property="FontSize" Value="{OnIdiom 14, Tablet=16, Desktop=18}" />
+    </Style>
+
+    <!-- Input Picker Style -->
+    <Style x:Key="InputPickerStyle" TargetType="Picker">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource White}}" />
+        <Setter Property="FontSize" Value="{OnIdiom 14, Tablet=16, Desktop=18}" />
+    </Style>
+
+    <!-- Section Label Style -->
+    <Style x:Key="SectionLabelStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource White}}" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="FontSize" Value="{OnIdiom 16, Tablet=20, Desktop=24}" />
+        <Setter Property="Margin" Value="0,8,0,4" />
+    </Style>
+
+    <!-- Page Background -->
+    <Color x:Key="FormBackgroundLight">#F5F5F5</Color>
+    <Color x:Key="FormBackgroundDark">#1f1f1f</Color>
+
+    <!-- Button Style -->
+    <Style x:Key="SubmitButtonStyle" TargetType="Button">
+        <Setter Property="BackgroundColor" Value="{StaticResource PrimaryColor}" />
+        <Setter Property="TextColor" Value="White" />
+        <Setter Property="CornerRadius" Value="8" />
+        <Setter Property="FontSize" Value="{OnIdiom 14, Tablet=16, Desktop=18}" />
+        <Setter Property="Padding" Value="{OnIdiom 16, Tablet=20, Desktop=24}" />
+        <Setter Property="HeightRequest" Value="{OnIdiom 46, Tablet=52, Desktop=58}" />
+    </Style>
+
+    <!-- Header Title Style -->
+    <Style x:Key="HeaderTitleStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{StaticResource PrimaryColor}" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="FontSize" Value="{OnIdiom 24, Tablet=28, Desktop=32}" />
+        <Setter Property="HorizontalOptions" Value="Center" />
+    </Style>
+
+    <!-- Header Subtitle Style -->
+    <Style x:Key="HeaderSubtitleStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource LightOnDarkBackground}}" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="FontSize" Value="{OnIdiom 16, Tablet=18, Desktop=20}" />
+        <Setter Property="HorizontalOptions" Value="Center" />
+    </Style>
+
+    <!-- Header Description Style -->
+    <Style x:Key="HeaderDescriptionStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource Gray500}, Dark={StaticResource Gray300}}" />
+        <Setter Property="FontSize" Value="{OnIdiom 12, Tablet=14, Desktop=16}" />
+        <Setter Property="HorizontalOptions" Value="Center" />
+        <Setter Property="HorizontalTextAlignment" Value="Center" />
+    </Style>
+
+    <!-- Card Style -->
+    <Style x:Key="CardStyle" TargetType="Frame">
+        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light=White, Dark={StaticResource DarkSecondaryBackground}}" />
+        <Setter Property="CornerRadius" Value="12" />
+        <Setter Property="HasShadow" Value="True" />
+        <Setter Property="Padding" Value="{OnIdiom 16, Tablet=20, Desktop=24}" />
+        <Setter Property="BorderColor" Value="Transparent" />
+    </Style>
+
+    <!-- Info Card Item Style -->
+    <Style x:Key="InfoCardItemStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource White}}" />
+        <Setter Property="FontSize" Value="{OnIdiom 12, Tablet=14, Desktop=16}" />
+    </Style>
+
+    <!-- Section Icon Style -->
+    <Style x:Key="SectionIconStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{StaticResource PrimaryColor}" />
+        <Setter Property="FontSize" Value="{OnIdiom 20, Tablet=24, Desktop=28}" />
+        <Setter Property="VerticalOptions" Value="Center" />
+    </Style>
+
+    <!-- Input Label Style -->
+    <Style x:Key="InputLabelStyle" TargetType="Label">
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource DarkOnLightBackground}, Dark={StaticResource White}}" />
+        <Setter Property="FontSize" Value="{OnIdiom 12, Tablet=14, Desktop=16}" />
+        <Setter Property="FontAttributes" Value="Bold" />
+        <Setter Property="Margin" Value="0,8,0,4" />
+    </Style>
+
+</ResourceDictionary>
